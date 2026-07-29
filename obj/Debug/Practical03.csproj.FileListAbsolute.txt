@@ -1,0 +1,8 @@
+D:\5th sem\.NET\Practical03\bin\Debug\Practical03.exe.config
+D:\5th sem\.NET\Practical03\bin\Debug\Practical03.exe
+D:\5th sem\.NET\Practical03\bin\Debug\Practical03.pdb
+D:\5th sem\.NET\Practical03\obj\Debug\Practical03.csproj.AssemblyReference.cache
+D:\5th sem\.NET\Practical03\obj\Debug\Practical03.csproj.CoreCompileInputs.cache
+D:\5th sem\.NET\Practical03\obj\Debug\Practical03.exe
+D:\5th sem\.NET\Practical03\obj\Debug\Practical03.pdb
+D:\5th sem\.NET\Practical03\obj\Debug\Practical03.exe.config
